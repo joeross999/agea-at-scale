@@ -1,11 +1,29 @@
 # Allow-list: ignore everything in the project folder, then name what is published.
-# The data (explore/), the cache, papers, notebooks and project notes stay local.
+# The data (explore/), the cache, papers, scratch notebooks and project notes stay local.
 /*
 !/agea/
 !/tests/
 !/README.md
 !/requirements.txt
 !/.gitignore
+!/LICENSE
+!/agea_at_scale_JosephRoss.ipynb
+!/agea_at_scale_JosephRoss.pdf
+!/108_proposal_JosephRoss.ipynb
+!/figures/
+!/results/
+
+# Under explore/, only the images the report and proposal notebooks display.
+!/explore/
+/explore/*
+!/explore/images/
+/explore/images/*
+!/explore/images/AGEA_DEMO.png
+!/explore/images/ISH_MERFISH_SPATIAL.png
+!/explore/images/CELL_BASED_PREDICTIONS.png
+
+# README draft, never published
+/README_DRAFT.md
 
 # Never published, wherever they appear
 __pycache__/

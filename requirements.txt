@@ -8,3 +8,9 @@ matplotlib==3.11.2
 igraph==1.0.0
 pyarrow==26.0.1
 anndata==0.13.4
+
+# Report notebook
+ipykernel==7.4.0
+
+# MERFISH download (python -m agea.prepare_merfish)
+abc_atlas_access @ git+https://github.com/alleninstitute/abc_atlas_access.git@c41564db0fff53e8e4c39f513ddf110e6e3650a6
