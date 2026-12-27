@@ -22,7 +22,7 @@ To accomplish my tasks I built a testing harness that cleans and caches the data
 
 ##### Main Finding
 
-HNSW index returns nearly the exact neighbor results about 90 times faster than a flat search on the ISH data.  Product quantization compresses the data best out our of the options tested with 190-fold compression at recall@100 of 0.79 while maintaining biological scores.  Graph based clustering relied on Louvain after other scalable methods failed.  
+HNSW index returns nearly the exact neighbor results about 90 times faster than a flat search on the ISH data.  Product quantization compresses the data best out of the options tested with 190-fold compression at recall@100 of 0.79 while maintaining biological scores.  Graph based clustering relied on Louvain after other scalable methods failed.  
 
 ![Chosen Indexes Compared](figures/report_chosen.png)
 
